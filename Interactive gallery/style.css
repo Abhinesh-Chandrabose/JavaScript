@@ -1,0 +1,12 @@
+#main-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#thumbnail-container img {
+    max-width: 100px;
+    cursor: pointer;
+    margin-right: 5px;
+}

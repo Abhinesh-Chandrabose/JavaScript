@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | What I'm Doing</title>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --text: #1e293b;
+            --accent: #6366f1;
+            --card: #ffffff;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .profile-card {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: var(--accent);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: white;
+        }
+
+        h1 { margin: 10px 0; font-size: 1.5rem; }
+        p { color: #64748b; margin-bottom: 25px; }
+
+        .section {
+            text-align: left;
+            margin-top: 30px;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 20px;
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .status-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .status-item {
+            background: #f1f5f9;
+            margin-bottom: 10px;
+            padding: 12px 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .emoji { margin-right: 12px; }
+
+        .links {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        .btn {
+            text-decoration: none;
+            background: var(--text);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            transition: opacity 0.2s;
+        }
+
+        .btn:hover { opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-card">
+            <div class="avatar"></div>
+            
+            <h1>Abhinesh Chandrabose</h1>
+            <p>Creating web experiences that are both functional and delightful.</p>
+
+            <div class="section">
+                <div class="section-title">Current Focus</div>
+                <div class="status-list">
+                    <div class="status-item">
+                        <span class="emoji">🚀</span>
+                        <span>Building a new web project</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="emoji">📖</span>
+                        <span>Reading "Atomic Habits"</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="emoji">☕</span>
+                        <span>Perfecting my espresso shot</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="links">
+                <a href="#" class="btn">GitHub</a>
+                <a href="#" class="btn">LinkedIn</a>
+                <a href="mailto:hello@example.com" class="btn">Email Me</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
