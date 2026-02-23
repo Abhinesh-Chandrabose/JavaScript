@@ -1,0 +1,15 @@
+.out-of-stock-image
+{
+    filter : grayscale(100%);
+    opacity : 0.5;
+}
+
+.out-of-stock-btn
+{
+    background-color : #ff0000;
+    color : #ffffff;
+    border : none;
+    padding : 10px 20px;
+    cursor : not-allowed;
+    opacity : 0.5;
+}
